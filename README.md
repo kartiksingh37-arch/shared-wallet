@@ -1,13 +1,43 @@
-# Sample Hardhat Project
+ # Shared Wallet Smart Contract 💼🔐
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a script that deploys that contract.
+A **Shared Wallet** smart contract where the owner can add users with a **monthly spending limit**. Users can withdraw ETH only within their assigned limits, and the limit resets automatically after 30 days.
 
-Try running some of the following tasks:
+✅ Deployed & Verified on Sepolia Testnet.
 
-```shell
-npx hardhat help
-npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat run scripts/deploy.js
-```
+---
+
+## 🚀 Features
+
+- ✅ Owner-controlled shared wallet
+- ✅ Add/remove users with monthly spending limits
+- ✅ Users can withdraw ETH within allowed monthly limit
+- ✅ Automatic monthly spending reset (after 30 days)
+- ✅ Secure withdrawals using `.call`
+- ✅ Custom Solidity errors for gas efficiency
+- ✅ Fully tested using Hardhat + Mocha + Chai
+- ✅ Gas usage report included
+
+---
+
+## 📜 Verified Contract (Sepolia)
+
+- **Contract Address:** `0xE766DA58F87d42Dec8AF04831fa0a0D057e437e5`
+- **Etherscan (Verified Code):**  
+  https://sepolia.etherscan.io/address/0xE766DA58F87d42Dec8AF04831fa0a0D057e437e5#code
+
+---
+
+## 🛠 Tech Stack
+
+- Solidity `^0.8.20`
+- Hardhat
+- Ethers.js
+- Mocha + Chai
+- OpenZeppelin (not required, pure contract logic)
+- Sepolia Testnet Deployment
+- Etherscan Verification
+
+---
+
+## 📂 Project Structure
+
